@@ -3,7 +3,6 @@ QUERY API DOCUMENTATION
 question
 
 1. Get question --------> api/question/
-
 var formdata = new FormData();
 
 var requestOptions = {
